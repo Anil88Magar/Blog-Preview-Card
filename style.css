@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: hsl(47, 88%, 63%);
+  font-family: "Figtree", sans-serif;
+  font-weight: 400;
+}
+
+.card {
+  max-width: 375px;
+  padding: 16px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 12px;
+
+  border: 1px solid hsl(0, 0%, 7%);
+  box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.card-header img {
+  border-radius: 11px;
+}
+
+.tag {
+  padding: 4px 8px;
+  background-color: hsl(47, 88%, 63%);
+  align-self: flex-start;
+  color: hsl(0, 0%, 7%);
+  font-weight: 600;
+  border-radius: 5px;
+}
+
+time {
+  margin-bottom: 16px;
+}
+
+.card-heading {
+  margin-bottom: 16px;
+}
+
+.card-description {
+  color: hsl(0, 0%, 42%);
+  margin-bottom: 16px;
+}
+
+figure {
+  display: flex;
+
+  align-items: center;
+  gap: 20px;
+}
+
+figure img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+
+figcaption {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
